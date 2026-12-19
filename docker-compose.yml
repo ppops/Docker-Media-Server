@@ -1074,7 +1074,7 @@ services:
     container_name: wizarr
     image: ghcr.io/wizarrrr/wizarr
     ports:
-      - 5690:5690
+      - "127.0.0.1:5690:5690"
     volumes:
       - ${USERDIR}/docker/wizarr:/data
     environment:
@@ -1082,6 +1082,7 @@ services:
       - PGID=${PGID}
       - DISABLE_BUILTIN_AUTH=false
       - TZ=${TZ}
+      - TRUST_PROXY_HEADERS=true
     networks:
       - media_bridge
 
