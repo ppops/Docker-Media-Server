@@ -86,6 +86,7 @@ services:
       - ${SERVER4}/:/server4
     environment:
       - "GLANCES_OPT=-C /glances/conf/glances.conf -w"
+      - "GLANCES_OPT=-w -B 0.0.0.0"
     pid: 'host'
     restart: always
 
