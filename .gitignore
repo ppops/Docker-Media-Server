@@ -55,6 +55,15 @@ paperless-gpt/
 paperless-media/
 paperless-ngx/
 paperless-redis/
+paperless-db/
 seerr/
 tracearr-db/
 tracearr-redis/
+profillar/
+librarium/
+wizarr/
+dispatcharr/
+daddylive-stream-resolver/
+profilarr/
+jellyfin-cache/
+
